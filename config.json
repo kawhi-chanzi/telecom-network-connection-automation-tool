@@ -1,0 +1,11 @@
+{
+  "taskName": "CampusWifiAutoPortal",
+  "ssidPrefixes": [
+    "ChinaNet-"
+  ],
+  "portalUrl": "http://www.qq.com/",
+  "browserPath": "",
+  "delaySeconds": 2,
+  "probeTimeoutMs": 3000,
+  "enableLog": true
+}

@@ -1,0 +1,17 @@
+# 本地运行日志与测试产物
+auto_portal.log
+*.log
+
+# 打包产物
+*.zip
+
+# 防止误提交本地浏览器程序与个人数据
+chrome.exe
+User Data/
+Cache/
+Dictionaries/
+
+# 系统临时文件
+Thumbs.db
+desktop.ini
+.DS_Store
